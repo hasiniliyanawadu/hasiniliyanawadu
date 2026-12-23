@@ -1,0 +1,47 @@
+<svg width="900" height="145" viewBox="0 0 900 145" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hasini Liyanawadu Animated Footer">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4">
+        <animate attributeName="stop-color" values="#06B6D4;#7C3AED;#06B6D4" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="55%" stop-color="#5B21B6">
+        <animate attributeName="stop-color" values="#5B21B6;#0E7490;#5B21B6" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#090D16">
+        <animate attributeName="stop-color" values="#090D16;#1E1B4B;#090D16" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="footWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="892" height="137" rx="18" fill="url(#footGrad)" />
+
+  
+  <path fill="url(#footWave)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
+      M4,52 Q225,18 450,52 T896,52 L896,141 L4,141 Z;
+      M4,34 Q225,74 450,34 T896,34 L896,141 L4,141 Z;
+      M4,52 Q225,18 450,52 T896,52 L896,141 L4,141 Z" />
+  </path>
+
+  
+  <circle cx="145" cy="36" r="4" fill="#67E8F9" opacity="0.7">
+    <animate attributeName="opacity" values="0.3;0.95;0.3" dur="3.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="755" cy="38" r="4" fill="#F472B6" opacity="0.7">
+    <animate attributeName="opacity" values="0.9;0.3;0.9" dur="4s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <text x="450" y="88" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0.4">
+    Thanks for stopping by • Keep building with curiosity ✨
+  </text>
+  <text x="450" y="114" text-anchor="middle" fill="#E0F2FE" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5">
+    Hasini Liyanawadu  |  Colombo &amp; Gampaha, Sri Lanka
+  </text>
+</svg>
