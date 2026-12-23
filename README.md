@@ -1,6 +1,6 @@
 <!-- Animated Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,45:5B21B6,100:06B6D4&height=225&section=header&text=Hasini%20Liyanawadu&fontSize=44&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=AI%20%26%20Cloud%20Builder%20%7C%20CS%20%26%20IT%20%40%20USJ%20%7C%20Community%20Lead&descAlignY=60&descSize=16" alt="Hasini Liyanawadu Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hasini%20Liyanawadu&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Cloud%20Builder%20%7C%20CS%20%26%20IT%20%40%20USJ%20%7C%20Community%20Lead&descAlignY=58&descSize=16" alt="Hasini Liyanawadu Header" />
 </p>
 
 <!-- Typing Bio -->
