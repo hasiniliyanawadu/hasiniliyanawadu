@@ -37,7 +37,11 @@
 ## ***Support:***
 <p><a href="https://www.buymeacoffee.com/Hasini_Liyanawadu"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Hasly" /></a></p>
 
-<p><a href="https://ko-fi.com/hasiniliyanawadu"> <img align="left" src="https://www.ko-fi.com/img/githubbutton_sm.svg" height="50" width="210" alt="Hasly" /></a></p><br>
+<p align="left">
+  <a href="https://ko-fi.com/hasiniliyanawadu">
+    <img src="https://img.shields.io/badge/Ko--fi-Support%20me-F16061?logo=ko-fi&logoColor=white&style=for-the-badge" alt="Hasly" height="40" />
+  </a>
+</p>
 <br>
 
 <!-- Connect with me:
