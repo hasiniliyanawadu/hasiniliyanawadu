@@ -111,3 +111,7 @@
     <img src="https://img.shields.io/badge/Ko--fi-Support%20me-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" height="46" alt="Ko-fi" />
   </a>
 </p>
+
+<p align="center">
+  <img src="./footer.svg?v=1" width="100%" alt="Hasini Liyanawadu Animated Footer" />
+</p>
