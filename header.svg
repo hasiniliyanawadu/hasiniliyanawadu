@@ -1,0 +1,56 @@
+<svg width="900" height="235" viewBox="0 0 900 235" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hasini Liyanawadu Animated Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16">
+        <animate attributeName="stop-color" values="#090D16;#1E1B4B;#090D16" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="55%" stop-color="#5B21B6">
+        <animate attributeName="stop-color" values="#5B21B6;#0E7490;#5B21B6" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#06B6D4">
+        <animate attributeName="stop-color" values="#06B6D4;#7C3AED;#06B6D4" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="235" rx="18" fill="url(#bgGrad)" />
+
+  
+  <circle cx="120" cy="52" r="28" fill="#22D3EE" opacity="0.14">
+    <animate attributeName="cy" values="52;36;52" dur="5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="780" cy="175" r="40" fill="#F472B6" opacity="0.14">
+    <animate attributeName="cy" values="175;152;175" dur="6.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="450" cy="40" r="18" fill="#A78BFA" opacity="0.12">
+    <animate attributeName="r" values="18;24;18" dur="6s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <path fill="url(#waveGrad)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
+      M0,180 Q225,140 450,180 T900,180 L900,235 L0,235 Z;
+      M0,170 Q225,210 450,170 T900,170 L900,235 L0,235 Z;
+      M0,180 Q225,140 450,180 T900,180 L900,235 L0,235 Z" />
+  </path>
+
+  
+  <text x="450" y="78" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="0.5">
+    Hasini Liyanawadu
+  </text>
+
+  
+  <text x="450" y="116" text-anchor="middle" fill="#67E8F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600">
+    AI Innovator | Ambassador @US-SL Fulbright, McKinsey, Pieces, IEP, WiDS, WTM, WomenTech, ULG, Aibrary
+  </text>
+
+  
+  <text x="450" y="142" text-anchor="middle" fill="#E0F2FE" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="500">
+    Notion CL | Postman SE | Alumni @Harvard ALP, Stanford CIP | CCNA | CyberOps | AWS AI ML Scholar'24/25/26 | SheFi'26 | WIC | WFFSL | R2R | AICSL
+  </text>
+</svg>
