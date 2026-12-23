@@ -1,51 +1,7 @@
 <!-- Animated SVG Banner (Self-contained, zero external banner outage) -->
+
 <p align="center">
-  <svg width="100%" height="210" viewBox="0 0 900 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hasini Liyanawadu Animated Banner">
-    <defs>
-      <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#090D16">
-          <animate attributeName="stop-color" values="#090D16;#1E1B4B;#090D16" dur="8s" repeatCount="indefinite" />
-        </stop>
-        <stop offset="55%" stop-color="#5B21B6">
-          <animate attributeName="stop-color" values="#5B21B6;#0E7490;#5B21B6" dur="8s" repeatCount="indefinite" />
-        </stop>
-        <stop offset="100%" stop-color="#06B6D4">
-          <animate attributeName="stop-color" values="#06B6D4;#7C3AED;#06B6D4" dur="8s" repeatCount="indefinite" />
-        </stop>
-      </linearGradient>
-      <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-        <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.35" />
-        <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.35" />
-        <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.35" />
-      </linearGradient>
-    </defs>
-
-    <rect width="900" height="210" rx="18" fill="url(#bgGrad)" />
-
-    <!-- Floating orbs -->
-    <circle cx="130" cy="52" r="26" fill="#22D3EE" opacity="0.14">
-      <animate attributeName="cy" values="52;36;52" dur="5s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="775" cy="150" r="38" fill="#F472B6" opacity="0.14">
-      <animate attributeName="cy" values="150;128;150" dur="6.5s" repeatCount="indefinite" />
-    </circle>
-
-    <!-- Animated wave -->
-    <path fill="url(#waveGrad)">
-      <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
-        M0,155 Q225,115 450,155 T900,155 L900,210 L0,210 Z;
-        M0,145 Q225,185 450,145 T900,145 L900,210 L0,210 Z;
-        M0,155 Q225,115 450,155 T900,155 L900,210 L0,210 Z" />
-    </path>
-
-    <!-- Title & Subtitle -->
-    <text x="450" y="92" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="0.5">
-      Hasini Liyanawadu
-    </text>
-    <text x="450" y="130" text-anchor="middle" fill="#E0F2FE" font-family="JetBrains Mono, Consolas, monospace" font-size="16">
-      AI &amp; Cloud Builder • CS &amp; IT @ USJ • Community Lead
-    </text>
-  </svg>
+  <img src="./header.svg" width="100%" alt="Hasini Liyanawadu Animated Banner" />
 </p>
 
 <!-- Typing Animation -->
